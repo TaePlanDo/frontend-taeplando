@@ -74,7 +74,6 @@ export function GroupListPage() {
           <CustomizedDialog
             open={dialogOpen}
             onOpenChange={setDialogOpen}
-            className="max-h-[calc(100dvh-2rem)] overflow-y-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
             title={
               editingGroup
                 ? "Edytuj Grupę treningową"
@@ -97,7 +96,7 @@ export function GroupListPage() {
             />
           </CustomizedDialog>
           <CustomizedDialog
-            className="w-[calc(100%-2rem)] max-h-[calc(100dvh-2rem)] overflow-y-auto [overflow-wrap:anywhere] [scrollbar-width:none] sm:max-h-none sm:max-w-190 sm:overflow-visible sm:[overflow-wrap:normal] [&::-webkit-scrollbar]:hidden"
+            className="[overflow-wrap:anywhere] sm:max-h-none sm:max-w-190 sm:overflow-visible sm:[overflow-wrap:normal]"
             title={
               schemaGroup ? `Schemat: ${schemaGroup.name}` : "Schemat grupy"
             }

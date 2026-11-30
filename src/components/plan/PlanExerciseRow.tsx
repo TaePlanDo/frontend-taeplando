@@ -176,7 +176,7 @@ export function PlanExerciseRow({
         open={open}
         onOpenChange={setOpen}
         title="Podgląd ćwiczenia"
-        className="grid-rows-[auto_minmax(0,1fr)] max-h-[calc(100dvh-2rem)] gap-5 overflow-hidden p-4 sm:!top-8 sm:!bottom-8 sm:!h-auto sm:!translate-y-0 sm:max-w-190 sm:p-6"
+        className="dialog-rows gap-5 overflow-hidden p-4 sm:!top-8 sm:!bottom-8 sm:!h-auto sm:!translate-y-0 sm:max-w-190 sm:p-6"
       >
         <ExerciseReadonlyModal
           kind="snapshot"
