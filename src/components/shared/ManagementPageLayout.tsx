@@ -24,8 +24,8 @@ export function ManagementPageLayout({
   children,
 }: ManagementPageLayoutProps) {
   return (
-    <div className="flex flex-1 justify-center">
-      <div className="mb-12 flex h-full max-w-96 flex-col gap-4 lg:max-w-220">
+    <div className="flex flex-1 justify-center px-4 sm:px-6">
+      <div className="mb-12 flex h-full w-full max-w-96 flex-col gap-4 lg:max-w-220">
         <div className="mt-12 flex h-full flex-row gap-4">
           <div className="flex w-2/3 flex-col gap-2">
             <h1 className="text-2xl font-bold text-primary">{title}</h1>
