@@ -38,7 +38,7 @@ export function GroupPlanChoiceDialog({
       open={open}
       onOpenChange={onOpenChange}
       title={group.name}
-      className="grid-rows-[auto_minmax(0,1fr)] max-h-[calc(100dvh-2rem)] gap-5 overflow-hidden sm:max-w-3xl"
+      className="dialog-rows gap-5 overflow-hidden sm:max-w-3xl"
     >
       <div className="flex h-full min-h-0 flex-col overflow-hidden">
         <ScrollArea

@@ -61,7 +61,7 @@ export function CustomizedAlertDialog({
       }}
     >
       <AlertDialogTrigger asChild>{trigger}</AlertDialogTrigger>
-      <AlertDialogContent className="flex max-h-[calc(100dvh-2rem)] flex-col border-foreground/10 bg-background text-foreground">
+      <AlertDialogContent className="flex dialog-max-height flex-col border-foreground/10 bg-background text-foreground">
         <AlertDialogHeader className="flex min-h-0 flex-1 flex-col">
           <AlertDialogTitle className="shrink-0 text-2xl">
             {title}

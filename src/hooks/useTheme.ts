@@ -16,6 +16,12 @@ function applyTheme(theme: Theme) {
   const root = document.documentElement;
   root.classList.toggle("light", theme === "light");
   root.classList.toggle("dark", theme === "dark");
+  document
+    .querySelector('meta[name="theme-color"]')
+    ?.setAttribute(
+      "content",
+      getComputedStyle(root).getPropertyValue("--background"),
+    );
   try {
     localStorage.setItem(STORAGE_KEY, theme);
   } catch {

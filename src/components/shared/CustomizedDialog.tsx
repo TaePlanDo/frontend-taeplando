@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { cn } from "cn";
 
 import {
   Dialog,
@@ -31,7 +32,9 @@ export function CustomizedDialog({
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       {trigger ? <DialogTrigger asChild>{trigger}</DialogTrigger> : null}
-      <DialogContent className={className}>
+      <DialogContent
+        className={cn("dialog-max-height overflow-y-auto", className)}
+      >
         <DialogHeader>
           <DialogTitle>{title}</DialogTitle>
           {description ? (

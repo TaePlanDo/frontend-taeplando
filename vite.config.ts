@@ -28,6 +28,7 @@ export default defineConfig(({ mode }) => {
           "logo.png",
           "pwa-192x192.png",
           "pwa-512x512.png",
+          "pwa-maskable-512x512.png",
           "exercise-placeholder-dark.svg",
           "exercise-placeholder-light.svg",
         ],
@@ -37,7 +38,7 @@ export default defineConfig(({ mode }) => {
           lang: "pl",
           start_url: "/",
           display: "standalone",
-          theme_color: "#f04a23",
+          theme_color: "#18181b",
           background_color: "#18181b",
           icons: [
             {
@@ -49,6 +50,12 @@ export default defineConfig(({ mode }) => {
               src: "pwa-512x512.png",
               sizes: "512x512",
               type: "image/png",
+            },
+            {
+              src: "pwa-maskable-512x512.png",
+              sizes: "512x512",
+              type: "image/png",
+              purpose: "maskable",
             },
           ],
         },
