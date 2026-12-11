@@ -100,7 +100,7 @@ export function ExerciseForm({ exercise, onClose }: Props) {
               control={control}
               name="name"
               label="Nazwa ćwiczenia"
-              placeholder="np. Borek"
+              placeholder="np. Berek"
               disabled={isSubmitting}
             />
             <Controller
